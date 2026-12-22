@@ -1,0 +1,39 @@
+{
+  "name": "hiddenink",
+  "version": "0.1.0",
+  "description": "Finds invisible and deceptive text in repos, documents and prompts: hidden Unicode messages, Trojan Source, look-alike letters, comments that instruct an AI.",
+  "type": "module",
+  "bin": {
+    "hiddenink": "bin/hiddenink.js"
+  },
+  "exports": "./src/index.js",
+  "files": [
+    "bin",
+    "src",
+    "README.ru.md"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "unicode",
+    "invisible-characters",
+    "prompt-injection",
+    "trojan-source",
+    "homoglyph",
+    "zero-width",
+    "bidi",
+    "security",
+    "ai",
+    "llm",
+    "cli"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/cacawaca/hiddenink.git"
+  }
+}
